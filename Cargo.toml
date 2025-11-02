@@ -1,0 +1,10 @@
+[package]
+name = "mav-rerun-vis"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.48", features = ["derive"] }
+rerun = "0.24.0"
+mavio = { git = "https://gitlab.com/peterkrull/mavio/", branch = "frame-parser", features = ["dlct-common", "tokio", "serde"] }
+chrono = "0.4.42"
